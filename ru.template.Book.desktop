@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+X-Nemo-Application-Type=silica-qt5
+Icon=ru.template.Book
+Exec=/usr/bin/ru.template.Book
+Name=Book
+Name[ru]=Книга
+
+[X-Application]
+Permissions=
+OrganizationName=ru.template
+ApplicationName=Book
+ExecDBus=/usr/bin/ru.template.Book
